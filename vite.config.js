@@ -5,7 +5,7 @@ import vue from '@vitejs/plugin-vue'
 import vueDevTools from 'vite-plugin-vue-devtools'
 
 export default defineConfig({
-  base: '/AutoSupercharco-Frontend/',
+  base:'/AutoSuperCharco-Frontend/',
   plugins: [
     vue(),
     vueDevTools(),
