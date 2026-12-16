@@ -2,7 +2,7 @@
 import { ref, computed, onMounted } from 'vue'
 
 // URL del backend Spring Boot
-const API_URL = 'http://localhost:8080/productos'
+const API_URL = "https://autoserviciosupercharco-backend-production.up.railway.app/productos";
 
 // Lista de productos
 const productos = ref([])
